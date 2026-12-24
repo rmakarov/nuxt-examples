@@ -23,4 +23,5 @@ export default defineNuxtConfig({
 	modules: ["@nuxt/eslint", "@nuxt/a11y"],
 	compatibilityDate: "2025-07-15",
 	devtools: { enabled: true },
+	css: ["@vue-flow/core/dist/style.css", "@vue-flow/core/dist/theme-default.css", "@vue-flow/controls/dist/style.css"],
 });
